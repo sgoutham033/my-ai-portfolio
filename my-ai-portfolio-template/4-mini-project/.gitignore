@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+myenv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+chennai_ride_trips.csv

@@ -1,0 +1,1001 @@
+trip_id,pickup_zone,drop_zone,start_time,distance_km,fare,rating,cancelled
+T100276,Chennai Central,Siruseri,2026-11-14 05:55:00,38.0,571,5,No
+T100529,Navalur,Besant Nagar,2026-11-14 06:07:22,24.0,394,5,No
+T100512,Porur,Anna Nagar,2026-11-14 07:29:40,11.0,203,4,No
+T100153,Porur,Guindy,2026-11-14 07:38:43,10.9,0,,Yes
+T100300,Thiruvanmiyur,Perungudi,2026-11-14 07:45:58,3.1,86,5,No
+T100259,Perungudi,Besant Nagar,2026-11-14 07:54:10,6.0,123,5,No
+T100778,Velachery,Navalur,2026-11-14 08:04:58,21.9,439,4,No
+T100915,Sholinganallur,Egmore,2026-11-14 08:10:34,24.8,473,5,No
+T100119,Velachery,Perungudi,2026-11-14 08:13:49,4.5,138,4,No
+T100215,Besant Nagar,T. Nagar,2026-11-14 08:29:23,7.4,0,,Yes
+T100953,T. Nagar,Kilpauk,2026-11-14 08:47:16,6.8,169,4,No
+T100669,Kilpauk,Perungudi,2026-11-14 09:39:24,17.2,434,2,No
+T100937,Kilpauk,Medavakkam,2026-11-14 11:23:01,24.9,382,5,No
+T100587,T. Nagar,Velachery,2026-11-14 13:19:10,9.6,185,5,No
+T100504,Velachery,Chromepet,2026-11-14 13:54:31,11.5,195,5,No
+T100062,Chromepet,Kilpauk,2026-11-14 14:12:05,23.3,365,5,No
+T100061,Chromepet,Egmore,2026-11-14 14:20:11,24.7,382,5,No
+T100759,Guindy,Guindy,2026-11-14 15:09:18,2.3,78,5,No
+T100269,Airport,Velachery,2026-11-14 16:00:16,6.8,205,5,No
+T100875,Medavakkam,Airport,2026-11-14 16:05:55,10.8,253,4,No
+T100817,Guindy,Egmore,2026-11-14 16:30:31,11.9,0,,Yes
+T100536,Siruseri,Medavakkam,2026-11-14 16:32:25,16.2,0,,Yes
+T100384,Sholinganallur,Kilpauk,2026-11-14 16:39:04,28.5,446,5,No
+T100822,Porur,Egmore,2026-11-14 16:55:02,17.3,293,5,No
+T100340,T. Nagar,Mylapore,2026-11-14 17:40:46,4.8,0,,Yes
+T100262,Velachery,Sholinganallur,2026-11-14 17:52:07,13.1,347,4,No
+T100610,Mylapore,Tambaram,2026-11-14 18:09:16,28.8,639,4,No
+T100584,Chromepet,Tambaram,2026-11-14 18:47:55,7.6,195,2,No
+T100189,Airport,Guindy,2026-11-14 18:50:18,7.6,235,3,No
+T100963,Sholinganallur,Medavakkam,2026-11-14 20:18:08,6.3,158,2,No
+T100052,Besant Nagar,Kilpauk,2026-11-14 20:37:36,13.3,264,3,No
+T100952,Anna Nagar,Porur,2026-11-14 20:42:36,10.7,241,5,No
+T100288,T. Nagar,Anna Nagar,2026-11-14 21:54:28,7.4,178,5,No
+T100967,Thiruvanmiyur,Kilpauk,2026-11-14 21:55:03,14.8,310,2,No
+T100792,Adyar,Thiruvanmiyur,2026-11-14 23:21:52,2.6,98,3,No
+T100781,Airport,Anna Nagar,2026-11-14 23:28:04,15.5,376,5,No
+T100787,Airport,Chennai Central,2026-11-15 01:07:45,21.0,390,4,No
+T100375,Adyar,Guindy,2026-11-15 07:20:38,5.0,118,4,No
+T100673,Siruseri,Thiruvanmiyur,2026-11-15 08:03:14,23.4,540,5,No
+T100450,T. Nagar,Guindy,2026-11-15 09:25:04,5.7,145,3,No
+T100141,Egmore,T. Nagar,2026-11-15 09:53:30,6.3,163,4,No
+T100272,Chennai Central,Mylapore,2026-11-15 09:59:27,6.5,133,4,No
+T100730,Mylapore,Chromepet,2026-11-15 10:35:26,20.5,313,2,No
+T100127,Sholinganallur,Velachery,2026-11-15 11:18:04,12.4,228,4,No
+T100863,Guindy,Chennai Central,2026-11-15 12:24:10,13.3,221,5,No
+T100433,T. Nagar,Medavakkam,2026-11-15 12:44:10,18.0,305,4,No
+T100320,Velachery,Airport,2026-11-15 12:56:21,7.3,201,5,No
+T100483,Velachery,Chromepet,2026-11-15 13:00:04,11.2,196,4,No
+T100428,Tambaram,Kilpauk,2026-11-15 14:25:55,32.5,478,4,No
+T100876,Adyar,Navalur,2026-11-15 14:41:03,23.2,358,5,No
+T100204,Tambaram,Chromepet,2026-11-15 15:37:56,8.1,153,4,No
+T100728,T. Nagar,Anna Nagar,2026-11-15 16:20:11,6.9,135,5,No
+T100582,Medavakkam,T. Nagar,2026-11-15 17:03:17,18.3,447,5,No
+T100678,Adyar,Egmore,2026-11-15 17:28:20,11.5,0,,Yes
+T100021,Thiruvanmiyur,Adyar,2026-11-15 17:34:53,2.6,83,5,No
+T100005,Guindy,Velachery,2026-11-15 17:49:18,4.1,126,5,No
+T100441,Perungudi,Sholinganallur,2026-11-15 17:55:58,9.8,271,2,No
+T100649,Kilpauk,Sholinganallur,2026-11-15 19:05:20,27.9,453,5,No
+T100240,Anna Nagar,Anna Nagar,2026-11-15 19:07:01,3.5,95,1,No
+T100605,Velachery,Siruseri,2026-11-15 20:23:25,22.6,448,5,No
+T100921,T. Nagar,Thiruvanmiyur,2026-11-15 20:49:43,9.4,205,5,No
+T100930,Chromepet,Airport,2026-11-15 21:23:50,7.3,0,,Yes
+T100164,Besant Nagar,Besant Nagar,2026-11-15 21:49:36,1.8,83,4,No
+T100469,Kilpauk,Kilpauk,2026-11-15 22:38:01,2.6,100,5,No
+T100054,Besant Nagar,Kilpauk,2026-11-15 23:22:14,13.3,284,4,No
+T100619,Medavakkam,Adyar,2026-11-16 02:30:48,15.3,0,,Yes
+T100947,Velachery,Adyar,2026-11-16 03:00:40,6.6,133,4,No
+T100415,Sholinganallur,Thiruvanmiyur,2026-11-16 06:14:23,12.3,206,1,No
+T100668,Guindy,Chromepet,2026-11-16 07:03:03,13.3,224,1,No
+T100143,Anna Nagar,Besant Nagar,2026-11-16 07:57:31,15.4,246,5,No
+T100437,Chromepet,Velachery,2026-11-16 08:14:20,11.1,265,5,No
+T100959,Anna Nagar,Tambaram,2026-11-16 08:23:23,27.4,529,5,No
+T100406,Chennai Central,Medavakkam,2026-11-16 08:24:08,25.4,479,4,No
+T100495,Chennai Central,Anna Nagar,2026-11-16 08:28:55,9.0,229,5,No
+T100290,Adyar,Sholinganallur,2026-11-16 08:41:28,16.3,283,5,No
+T100970,T. Nagar,Tambaram,2026-11-16 09:18:45,24.7,475,5,No
+T100699,Navalur,Navalur,2026-11-16 10:07:39,1.7,69,1,No
+T100330,Adyar,Navalur,2026-11-16 10:17:40,23.3,360,2,No
+T100159,Tambaram,Velachery,2026-11-16 10:45:46,19.2,309,4,No
+T100317,T. Nagar,Velachery,2026-11-16 11:25:35,9.1,168,3,No
+T100401,Navalur,Mylapore,2026-11-16 14:17:13,27.9,416,3,No
+T100711,Tambaram,Anna Nagar,2026-11-16 14:19:33,28.2,0,,Yes
+T100510,Porur,Siruseri,2026-11-16 14:44:38,36.0,577,4,No
+T100383,Sholinganallur,Kilpauk,2026-11-16 15:14:58,26.5,408,5,No
+T100533,Anna Nagar,Airport,2026-11-16 16:43:52,15.0,322,4,No
+T100017,Tambaram,Sholinganallur,2026-11-16 17:03:14,17.8,304,5,No
+T100312,Guindy,Chromepet,2026-11-16 17:24:11,13.4,342,5,No
+T100133,Chennai Central,Siruseri,2026-11-16 17:27:32,38.7,741,5,No
+T100103,Velachery,Besant Nagar,2026-11-16 17:41:40,7.8,147,1,No
+T100357,Anna Nagar,Guindy,2026-11-16 18:20:15,11.6,256,4,No
+T100376,Mylapore,Chennai Central,2026-11-16 18:20:33,6.6,164,5,No
+T100814,Besant Nagar,Besant Nagar,2026-11-16 18:26:33,2.3,101,5,No
+T100748,Sholinganallur,Tambaram,2026-11-16 18:39:28,19.8,0,,Yes
+T100996,Sholinganallur,Thiruvanmiyur,2026-11-16 18:39:58,12.8,270,4,No
+T100564,Sholinganallur,Egmore,2026-11-16 19:48:49,25.5,0,,Yes
+T100919,Sholinganallur,Besant Nagar,2026-11-16 20:05:45,15.3,250,5,No
+T100746,Sholinganallur,Thiruvanmiyur,2026-11-16 20:12:10,12.8,213,5,No
+T100348,Adyar,Adyar,2026-11-16 20:53:36,3.0,85,4,No
+T100285,T. Nagar,Tambaram,2026-11-16 21:08:49,27.4,407,5,No
+T100664,Porur,T. Nagar,2026-11-16 21:10:36,10.7,198,2,No
+T100517,Chromepet,Chennai Central,2026-11-16 22:17:53,24.9,413,3,No
+T100237,Kilpauk,Airport,2026-11-17 01:16:14,17.0,342,4,No
+T100311,Egmore,Anna Nagar,2026-11-17 03:10:40,7.4,142,5,No
+T100560,Egmore,Tambaram,2026-11-17 04:04:36,33.5,0,,Yes
+T100976,T. Nagar,Chennai Central,2026-11-17 05:24:46,8.7,161,5,No
+T100151,Besant Nagar,Porur,2026-11-17 06:42:18,16.6,279,4,No
+T100492,Airport,Anna Nagar,2026-11-17 07:01:48,15.9,329,4,No
+T100226,Kilpauk,Tambaram,2026-11-17 07:11:27,31.4,485,5,No
+T100950,Perungudi,T. Nagar,2026-11-17 07:16:57,11.1,191,2,No
+T100461,Adyar,Egmore,2026-11-17 07:42:04,10.1,193,5,No
+T100794,Siruseri,Airport,2026-11-17 08:06:22,26.2,465,5,No
+T100282,Egmore,Chromepet,2026-11-17 08:15:26,24.8,411,5,No
+T100616,Guindy,Anna Nagar,2026-11-17 08:32:14,12.4,216,5,No
+T100100,Sholinganallur,T. Nagar,2026-11-17 08:34:08,20.8,443,2,No
+T100829,Anna Nagar,Chromepet,2026-11-17 09:07:05,21.6,426,5,No
+T100440,Guindy,Velachery,2026-11-17 09:09:05,3.9,147,5,No
+T100362,Navalur,Airport,2026-11-17 09:12:12,22.5,579,5,No
+T100603,Siruseri,Kilpauk,2026-11-17 09:25:39,41.2,911,3,No
+T100572,Sholinganallur,Adyar,2026-11-17 09:48:26,14.8,328,2,No
+T100978,Chromepet,Kilpauk,2026-11-17 09:56:39,25.0,0,,Yes
+T100118,Anna Nagar,Siruseri,2026-11-17 10:07:18,40.4,613,5,No
+T100167,Perungudi,Kilpauk,2026-11-17 10:29:07,17.2,276,5,No
+T100715,Airport,Mylapore,2026-11-17 10:37:12,16.3,327,4,No
+T100454,Sholinganallur,Medavakkam,2026-11-17 12:15:00,6.4,135,4,No
+T100870,Mylapore,Chromepet,2026-11-17 12:35:31,22.9,372,4,No
+T100826,Velachery,Adyar,2026-11-17 12:45:01,6.0,133,4,No
+T100842,Guindy,Velachery,2026-11-17 14:42:58,3.8,95,4,No
+T100918,T. Nagar,Siruseri,2026-11-17 14:49:09,30.5,485,3,No
+T100615,T. Nagar,Chennai Central,2026-11-17 15:22:52,7.7,147,4,No
+T100852,Kilpauk,Tambaram,2026-11-17 15:43:35,31.2,0,,Yes
+T100642,Airport,Medavakkam,2026-11-17 16:17:04,11.7,268,5,No
+T100576,Adyar,Siruseri,2026-11-17 16:55:48,29.1,450,4,No
+T100080,Medavakkam,Thiruvanmiyur,2026-11-17 17:09:31,14.5,321,3,No
+T100378,Mylapore,Sholinganallur,2026-11-17 17:28:15,22.5,452,5,No
+T100890,Egmore,Medavakkam,2026-11-17 17:44:24,26.8,566,4,No
+T100922,Perungudi,Navalur,2026-11-17 18:09:49,19.3,313,5,No
+T100361,Egmore,Adyar,2026-11-17 18:14:00,10.6,251,5,No
+T100611,Siruseri,Sholinganallur,2026-11-17 18:31:04,11.9,276,3,No
+T100114,Perungudi,Chennai Central,2026-11-17 18:36:14,18.8,310,4,No
+T100701,Kilpauk,Adyar,2026-11-17 18:39:50,13.2,0,,Yes
+T100236,Navalur,Velachery,2026-11-17 18:42:42,20.1,327,4,No
+T100577,Velachery,Velachery,2026-11-17 18:43:54,3.9,149,2,No
+T100628,Perungudi,Medavakkam,2026-11-17 18:57:10,9.8,214,1,No
+T100703,Perungudi,Guindy,2026-11-17 19:28:26,7.5,146,5,No
+T100741,Velachery,Airport,2026-11-17 19:36:32,7.1,235,4,No
+T100954,Airport,Egmore,2026-11-17 20:01:20,16.8,326,5,No
+T100620,Egmore,Navalur,2026-11-17 20:02:04,33.6,0,,Yes
+T100037,Besant Nagar,Sholinganallur,2026-11-17 20:16:11,16.1,0,,Yes
+T100025,Sholinganallur,Airport,2026-11-17 21:36:15,16.5,321,4,No
+T100924,Adyar,Guindy,2026-11-17 22:31:02,5.2,115,4,No
+T100868,Anna Nagar,Chromepet,2026-11-17 23:42:53,21.9,335,5,No
+T100966,Velachery,Guindy,2026-11-17 23:55:44,3.9,97,4,No
+T100601,Perungudi,Egmore,2026-11-18 00:47:34,17.5,283,5,No
+T100506,Besant Nagar,Besant Nagar,2026-11-18 05:22:02,1.4,63,4,No
+T100540,Airport,Thiruvanmiyur,2026-11-18 06:41:51,12.9,283,4,No
+T100134,Thiruvanmiyur,T. Nagar,2026-11-18 06:54:50,9.0,174,3,No
+T100871,Navalur,Chennai Central,2026-11-18 07:06:50,33.7,493,4,No
+T100652,Airport,Anna Nagar,2026-11-18 07:13:17,14.7,303,4,No
+T100068,Sholinganallur,Velachery,2026-11-18 07:36:19,11.4,198,5,No
+T100802,Sholinganallur,Mylapore,2026-11-18 07:37:35,22.2,371,5,No
+T100117,Kilpauk,Perungudi,2026-11-18 07:39:03,18.2,291,4,No
+T100183,Adyar,Chromepet,2026-11-18 07:47:37,17.1,269,5,No
+T100303,Velachery,Porur,2026-11-18 08:00:44,13.2,355,3,No
+T100494,Velachery,Navalur,2026-11-18 08:14:02,20.2,341,5,No
+T100520,Mylapore,Siruseri,2026-11-18 08:59:30,33.8,691,3,No
+T100066,Guindy,Kilpauk,2026-11-18 09:03:35,11.6,251,5,No
+T100447,Anna Nagar,Guindy,2026-11-18 09:40:29,12.1,283,5,No
+T100337,Chromepet,Besant Nagar,2026-11-18 10:45:11,19.9,321,5,No
+T100909,Besant Nagar,Sholinganallur,2026-11-18 11:05:15,14.9,254,5,No
+T100081,Medavakkam,Siruseri,2026-11-18 11:58:38,15.4,270,5,No
+T100126,T. Nagar,Egmore,2026-11-18 12:30:28,6.2,134,5,No
+T100691,Tambaram,Besant Nagar,2026-11-18 13:01:07,25.6,385,1,No
+T100974,Kilpauk,Adyar,2026-11-18 13:06:47,11.8,199,5,No
+T100547,Porur,Velachery,2026-11-18 14:54:50,12.0,204,3,No
+T100298,Chennai Central,Medavakkam,2026-11-18 15:12:53,29.0,468,5,No
+T100258,Besant Nagar,Medavakkam,2026-11-18 15:31:50,15.9,0,,Yes
+T100132,T. Nagar,Airport,2026-11-18 16:05:19,11.8,272,5,No
+T100234,Thiruvanmiyur,Navalur,2026-11-18 16:15:16,21.8,356,5,No
+T100199,Guindy,Kilpauk,2026-11-18 17:22:07,11.4,306,4,No
+T100173,Mylapore,Mylapore,2026-11-18 17:51:30,2.6,98,5,No
+T100742,Tambaram,Tambaram,2026-11-18 18:08:16,3.8,121,5,No
+T100568,Anna Nagar,Kilpauk,2026-11-18 18:14:59,4.4,0,,Yes
+T100543,Perungudi,Adyar,2026-11-18 18:33:54,6.0,0,,Yes
+T100313,Velachery,Perungudi,2026-11-18 18:42:06,4.5,143,4,No
+T100046,Adyar,Besant Nagar,2026-11-18 18:42:33,1.6,89,4,No
+T100894,Medavakkam,Navalur,2026-11-18 18:51:00,12.5,324,5,No
+T100834,Guindy,Egmore,2026-11-18 19:13:54,12.0,0,,Yes
+T100780,Airport,Anna Nagar,2026-11-18 19:19:27,15.5,436,5,No
+T100696,Chromepet,Besant Nagar,2026-11-18 20:46:45,18.8,304,4,No
+T100877,Anna Nagar,Perungudi,2026-11-19 04:03:42,19.4,305,2,No
+T100403,Adyar,Medavakkam,2026-11-19 07:32:02,16.3,261,2,No
+T100599,Velachery,Guindy,2026-11-19 08:02:20,3.8,144,3,No
+T100760,Medavakkam,Chromepet,2026-11-19 08:16:46,7.8,0,,Yes
+T100297,Medavakkam,Guindy,2026-11-19 08:20:51,14.2,0,,Yes
+T100485,Mylapore,Velachery,2026-11-19 08:29:35,11.7,198,5,No
+T100648,Egmore,Egmore,2026-11-19 09:01:16,3.4,121,3,No
+T100796,Medavakkam,Kilpauk,2026-11-19 09:06:38,25.0,601,4,No
+T100987,Siruseri,Navalur,2026-11-19 09:43:22,3.5,141,4,No
+T100873,Adyar,Siruseri,2026-11-19 09:49:07,28.6,541,5,No
+T100015,Perungudi,Kilpauk,2026-11-19 09:55:38,17.6,364,4,No
+T100253,Chromepet,Kilpauk,2026-11-19 10:45:18,23.5,362,1,No
+T100855,Velachery,Airport,2026-11-19 10:47:43,7.6,211,3,No
+T100779,Anna Nagar,Sholinganallur,2026-11-19 10:58:26,27.3,449,5,No
+T100243,Sholinganallur,Kilpauk,2026-11-19 11:12:29,25.9,413,1,No
+T100843,Adyar,Medavakkam,2026-11-19 11:41:44,15.3,260,5,No
+T100432,Kilpauk,Sholinganallur,2026-11-19 12:08:57,28.9,448,3,No
+T100769,Mylapore,Sholinganallur,2026-11-19 13:16:41,19.9,336,4,No
+T100273,Perungudi,Sholinganallur,2026-11-19 14:22:33,10.0,190,5,No
+T100455,Velachery,Tambaram,2026-11-19 14:43:39,18.8,322,5,No
+T100458,Tambaram,Medavakkam,2026-11-19 15:20:46,13.4,240,3,No
+T100859,Sholinganallur,Adyar,2026-11-19 16:05:47,15.1,267,5,No
+T100442,Tambaram,Kilpauk,2026-11-19 16:29:40,32.8,523,4,No
+T100374,Medavakkam,Medavakkam,2026-11-19 18:07:24,1.1,79,4,No
+T100903,Perungudi,Guindy,2026-11-19 18:22:20,7.2,221,3,No
+T100588,Anna Nagar,Airport,2026-11-19 18:23:40,14.7,319,3,No
+T100031,Sholinganallur,Chromepet,2026-11-19 18:35:45,14.0,230,4,No
+T100308,Sholinganallur,Airport,2026-11-19 18:35:57,17.4,437,4,No
+T100932,Navalur,Tambaram,2026-11-19 19:05:57,23.3,505,5,No
+T100624,Chennai Central,Adyar,2026-11-19 19:24:27,11.9,250,5,No
+T100675,T. Nagar,Porur,2026-11-19 19:47:32,11.9,255,4,No
+T100260,Chennai Central,Chromepet,2026-11-19 19:56:17,25.2,499,2,No
+T100448,Perungudi,Sholinganallur,2026-11-19 22:18:17,9.5,0,,Yes
+T100531,Anna Nagar,Kilpauk,2026-11-19 22:24:04,4.6,112,3,No
+T100971,Sholinganallur,Velachery,2026-11-20 01:13:29,12.7,214,5,No
+T100604,Tambaram,Chromepet,2026-11-20 02:34:54,7.8,156,4,No
+T100896,Airport,Velachery,2026-11-20 07:48:36,7.6,215,5,No
+T100439,Adyar,Velachery,2026-11-20 08:06:06,5.9,0,,Yes
+T100885,Thiruvanmiyur,Tambaram,2026-11-20 08:10:36,23.9,394,5,No
+T100609,Tambaram,T. Nagar,2026-11-20 08:24:18,26.5,429,4,No
+T100020,T. Nagar,Tambaram,2026-11-20 08:28:08,26.0,526,5,No
+T100065,Airport,Guindy,2026-11-20 08:30:17,7.8,268,5,No
+T100367,Airport,Anna Nagar,2026-11-20 08:45:18,15.2,383,2,No
+T100838,Chennai Central,T. Nagar,2026-11-20 08:47:12,8.4,160,5,No
+T100687,Adyar,Anna Nagar,2026-11-20 08:47:38,13.8,0,,Yes
+T100680,Guindy,Guindy,2026-11-20 08:49:25,1.9,84,5,No
+T100535,T. Nagar,Besant Nagar,2026-11-20 08:56:20,7.6,203,4,No
+T100994,Velachery,Kilpauk,2026-11-20 09:05:19,15.9,401,3,No
+T100869,Navalur,Adyar,2026-11-20 09:08:25,23.6,507,5,No
+T100498,Tambaram,Perungudi,2026-11-20 09:25:56,21.6,447,4,No
+T100449,Sholinganallur,Sholinganallur,2026-11-20 10:19:50,3.4,95,3,No
+T100453,Perungudi,Porur,2026-11-20 11:03:55,17.5,303,5,No
+T100774,Velachery,Thiruvanmiyur,2026-11-20 12:54:35,5.6,119,5,No
+T100053,Velachery,Egmore,2026-11-20 13:21:48,16.0,261,5,No
+T100786,T. Nagar,Chromepet,2026-11-20 14:29:01,17.5,294,5,No
+T100519,Guindy,Porur,2026-11-20 15:11:07,10.3,180,5,No
+T100524,Kilpauk,Adyar,2026-11-20 15:35:20,12.1,223,4,No
+T100477,Tambaram,Medavakkam,2026-11-20 15:47:33,13.0,216,5,No
+T100660,Egmore,Egmore,2026-11-20 16:20:36,1.2,61,1,No
+T100891,Besant Nagar,Tambaram,2026-11-20 16:51:54,27.9,416,4,No
+T100104,Thiruvanmiyur,Kilpauk,2026-11-20 16:52:55,14.7,257,4,No
+T100771,T. Nagar,Chromepet,2026-11-20 17:08:54,19.4,387,3,No
+T100026,Tambaram,Chromepet,2026-11-20 17:20:15,7.6,184,5,No
+T100521,Besant Nagar,T. Nagar,2026-11-20 17:29:24,8.1,150,4,No
+T100848,Medavakkam,Navalur,2026-11-20 17:42:52,11.5,198,3,No
+T100756,Siruseri,Porur,2026-11-20 17:44:44,36.3,744,5,No
+T100006,Besant Nagar,Egmore,2026-11-20 17:44:59,11.3,204,4,No
+T100142,Siruseri,Siruseri,2026-11-20 19:35:46,2.8,123,4,No
+T100594,Chennai Central,Velachery,2026-11-20 20:29:05,16.0,279,2,No
+T100581,Mylapore,T. Nagar,2026-11-20 21:29:11,4.9,110,4,No
+T100209,Siruseri,Sholinganallur,2026-11-20 21:47:07,12.1,219,4,No
+T100898,Anna Nagar,Anna Nagar,2026-11-21 02:27:24,1.4,65,3,No
+T100992,Anna Nagar,Porur,2026-11-21 03:59:22,10.1,189,5,No
+T100124,T. Nagar,Guindy,2026-11-21 07:16:12,5.4,117,5,No
+T100650,Egmore,T. Nagar,2026-11-21 07:47:32,6.5,136,2,No
+T100698,Anna Nagar,Porur,2026-11-21 08:03:01,10.3,241,3,No
+T100692,Anna Nagar,Medavakkam,2026-11-21 08:36:53,26.1,400,3,No
+T100071,Chennai Central,Perungudi,2026-11-21 09:18:44,18.9,314,3,No
+T100471,Adyar,Tambaram,2026-11-21 09:19:05,25.9,499,3,No
+T100446,Airport,Chennai Central,2026-11-21 09:27:40,19.0,452,3,No
+T100847,Kilpauk,Sholinganallur,2026-11-21 09:33:57,28.6,636,5,No
+T100916,Tambaram,Perungudi,2026-11-21 09:36:36,20.7,474,2,No
+T100123,Guindy,Egmore,2026-11-21 10:10:04,11.6,198,2,No
+T100927,Guindy,Velachery,2026-11-21 11:29:42,3.6,95,2,No
+T100803,Airport,Anna Nagar,2026-11-21 12:38:15,14.4,307,5,No
+T100144,Perungudi,Chennai Central,2026-11-21 15:11:42,18.4,302,2,No
+T100626,Anna Nagar,Besant Nagar,2026-11-21 15:18:54,15.0,263,3,No
+T100651,Siruseri,Velachery,2026-11-21 16:49:51,23.2,381,3,No
+T100665,Anna Nagar,Adyar,2026-11-21 17:12:55,15.0,322,5,No
+T100694,Airport,Navalur,2026-11-21 17:33:01,23.5,546,4,No
+T100007,Velachery,Kilpauk,2026-11-21 17:53:49,16.4,339,5,No
+T100146,T. Nagar,T. Nagar,2026-11-21 18:40:06,3.3,115,5,No
+T100676,Chromepet,Velachery,2026-11-21 18:43:06,12.1,208,5,No
+T100712,Navalur,Tambaram,2026-11-21 19:19:46,21.7,356,5,No
+T100405,Medavakkam,Guindy,2026-11-21 19:38:09,14.3,296,5,No
+T100396,Guindy,Guindy,2026-11-21 19:51:39,3.1,105,2,No
+T100799,Perungudi,Velachery,2026-11-21 20:38:28,4.9,134,4,No
+T100377,Tambaram,Chennai Central,2026-11-21 20:42:21,33.6,599,4,No
+T100107,Mylapore,Siruseri,2026-11-21 21:02:46,34.0,648,5,No
+T100480,Navalur,Perungudi,2026-11-21 21:59:09,19.3,0,,Yes
+T100106,Chromepet,Chromepet,2026-11-22 05:47:26,2.6,82,4,No
+T100727,Sholinganallur,Airport,2026-11-22 06:06:34,15.5,311,5,No
+T100546,Siruseri,Medavakkam,2026-11-22 06:30:37,14.6,236,3,No
+T100744,Navalur,Airport,2026-11-22 07:33:29,23.8,0,,Yes
+T100975,Mylapore,Chennai Central,2026-11-22 07:35:05,6.8,136,5,No
+T100895,Siruseri,Velachery,2026-11-22 07:40:38,22.1,371,5,No
+T100558,Medavakkam,Porur,2026-11-22 08:04:17,19.2,462,5,No
+T100338,Porur,Porur,2026-11-22 08:49:10,2.7,99,5,No
+T100001,Egmore,Egmore,2026-11-22 09:08:47,1.3,0,,Yes
+T100931,Navalur,Airport,2026-11-22 09:11:05,22.5,520,4,No
+T100736,Adyar,Besant Nagar,2026-11-22 09:20:21,1.4,82,4,No
+T100060,Thiruvanmiyur,Medavakkam,2026-11-22 10:15:53,14.5,241,4,No
+T100251,Navalur,Navalur,2026-11-22 10:52:05,2.3,79,5,No
+T100293,Tambaram,Tambaram,2026-11-22 11:26:12,2.9,87,1,No
+T100542,Navalur,Siruseri,2026-11-22 12:34:36,3.2,92,4,No
+T100048,Thiruvanmiyur,Mylapore,2026-11-22 12:45:18,7.8,151,5,No
+T100935,Mylapore,Thiruvanmiyur,2026-11-22 14:00:28,8.7,172,4,No
+T100379,Siruseri,Chennai Central,2026-11-22 15:18:01,41.9,652,3,No
+T100296,Medavakkam,Mylapore,2026-11-22 15:50:58,21.5,354,4,No
+T100109,Porur,Porur,2026-11-22 16:37:35,3.1,87,5,No
+T100810,Porur,T. Nagar,2026-11-22 16:43:09,10.9,199,3,No
+T100421,Navalur,Medavakkam,2026-11-22 17:24:36,12.3,266,5,No
+T100327,Navalur,Anna Nagar,2026-11-22 17:32:01,38.1,573,5,No
+T100131,Perungudi,Porur,2026-11-22 17:42:58,17.3,336,5,No
+T100850,Siruseri,Velachery,2026-11-22 17:44:09,23.9,383,4,No
+T100985,Siruseri,Adyar,2026-11-22 17:46:40,25.2,617,5,No
+T100968,Sholinganallur,Airport,2026-11-22 17:59:08,16.5,323,4,No
+T100322,Airport,Porur,2026-11-22 18:38:41,6.5,258,4,No
+T100629,Perungudi,Navalur,2026-11-22 18:49:37,18.6,448,2,No
+T100392,T. Nagar,Thiruvanmiyur,2026-11-22 19:08:43,9.9,273,5,No
+T100217,Perungudi,Siruseri,2026-11-22 19:17:50,21.2,464,5,No
+T100082,Thiruvanmiyur,Siruseri,2026-11-22 19:18:46,23.8,587,4,No
+T100700,Thiruvanmiyur,Kilpauk,2026-11-22 20:54:44,16.2,328,5,No
+T100770,Tambaram,Tambaram,2026-11-22 21:06:07,1.2,73,5,No
+T100833,Porur,Adyar,2026-11-22 23:45:36,15.6,325,4,No
+T100212,Tambaram,Thiruvanmiyur,2026-11-23 07:21:14,24.5,400,4,No
+T100181,Tambaram,Chromepet,2026-11-23 07:43:34,7.7,159,2,No
+T100028,Navalur,Egmore,2026-11-23 07:53:34,35.7,548,4,No
+T100180,Velachery,Kilpauk,2026-11-23 08:19:49,15.2,314,5,No
+T100798,Medavakkam,Adyar,2026-11-23 08:27:48,14.8,239,5,No
+T100720,Perungudi,Chennai Central,2026-11-23 09:01:50,17.0,401,3,No
+T100864,Tambaram,Adyar,2026-11-23 09:18:16,24.5,560,2,No
+T100523,Navalur,Anna Nagar,2026-11-23 09:20:49,35.8,528,5,No
+T100321,Guindy,Porur,2026-11-23 09:31:54,10.8,204,5,No
+T100231,Navalur,T. Nagar,2026-11-23 10:44:12,29.5,438,5,No
+T100239,Besant Nagar,Egmore,2026-11-23 10:50:13,11.0,195,4,No
+T100474,Porur,Perungudi,2026-11-23 14:20:34,17.2,279,5,No
+T100170,Adyar,Navalur,2026-11-23 15:54:06,23.6,389,4,No
+T100858,Adyar,Tambaram,2026-11-23 16:05:19,25.2,0,,Yes
+T100113,Kilpauk,Perungudi,2026-11-23 16:22:06,18.0,286,5,No
+T100370,Sholinganallur,Anna Nagar,2026-11-23 17:09:53,25.9,509,5,No
+T100165,Sholinganallur,Kilpauk,2026-11-23 17:19:30,26.4,0,,Yes
+T100598,Thiruvanmiyur,Egmore,2026-11-23 18:03:09,13.2,359,5,No
+T100990,Sholinganallur,Sholinganallur,2026-11-23 19:07:03,2.5,79,5,No
+T100459,Velachery,Besant Nagar,2026-11-23 19:34:23,7.6,231,4,No
+T100943,Mylapore,Chromepet,2026-11-23 19:50:58,21.6,391,5,No
+T100552,Perungudi,Sholinganallur,2026-11-23 21:28:24,10.3,197,5,No
+T100539,Siruseri,T. Nagar,2026-11-23 23:42:08,31.1,0,,Yes
+T100567,Kilpauk,Kilpauk,2026-11-24 05:50:46,1.1,60,4,No
+T100888,Perungudi,Chennai Central,2026-11-24 06:45:56,18.1,304,4,No
+T100245,Siruseri,T. Nagar,2026-11-24 07:19:07,31.3,491,5,No
+T100571,Besant Nagar,Chennai Central,2026-11-24 07:43:36,12.5,215,5,No
+T100580,Chennai Central,Adyar,2026-11-24 08:15:47,12.2,254,5,No
+T100775,Airport,Egmore,2026-11-24 08:27:43,18.4,0,,Yes
+T100003,Airport,Thiruvanmiyur,2026-11-24 09:13:48,12.7,279,5,No
+T100764,Navalur,T. Nagar,2026-11-24 09:40:50,28.6,553,3,No
+T100064,Tambaram,Kilpauk,2026-11-24 11:29:17,30.7,457,5,No
+T100271,Velachery,Kilpauk,2026-11-24 11:40:48,16.5,0,,Yes
+T100390,Perungudi,Navalur,2026-11-24 11:42:41,17.6,0,,Yes
+T100222,Tambaram,Kilpauk,2026-11-24 11:47:08,33.0,0,,Yes
+T100424,Sholinganallur,Navalur,2026-11-24 11:57:36,8.1,164,2,No
+T100672,Besant Nagar,Siruseri,2026-11-24 12:10:20,28.2,437,4,No
+T100076,T. Nagar,Anna Nagar,2026-11-24 12:31:18,7.6,149,5,No
+T100111,Besant Nagar,Adyar,2026-11-24 12:42:16,1.5,65,5,No
+T100241,Adyar,Anna Nagar,2026-11-24 15:29:14,14.9,256,4,No
+T100776,Thiruvanmiyur,T. Nagar,2026-11-24 15:51:38,10.2,188,5,No
+T100086,Perungudi,Chromepet,2026-11-24 16:25:41,13.8,233,4,No
+T100203,Medavakkam,Kilpauk,2026-11-24 16:49:43,26.8,405,1,No
+T100998,Sholinganallur,T. Nagar,2026-11-24 16:52:18,21.4,350,5,No
+T100934,Airport,T. Nagar,2026-11-24 17:52:46,12.1,323,2,No
+T100095,Guindy,Porur,2026-11-24 18:11:12,9.9,238,3,No
+T100491,Perungudi,Perungudi,2026-11-24 20:26:26,1.9,72,4,No
+T100749,Sholinganallur,Sholinganallur,2026-11-24 20:44:04,3.3,88,5,No
+T100148,Velachery,Perungudi,2026-11-24 21:32:25,5.1,116,4,No
+T100549,Mylapore,Perungudi,2026-11-24 23:09:38,11.9,203,1,No
+T100397,Egmore,Navalur,2026-11-25 04:48:31,33.3,494,4,No
+T100275,Porur,Siruseri,2026-11-25 05:54:36,32.2,473,3,No
+T100493,Chromepet,Sholinganallur,2026-11-25 06:49:30,13.4,240,4,No
+T100278,Adyar,Adyar,2026-11-25 07:43:57,1.2,61,5,No
+T100986,Adyar,Thiruvanmiyur,2026-11-25 08:05:12,2.9,129,3,No
+T100613,T. Nagar,Guindy,2026-11-25 08:17:23,5.6,154,4,No
+T100335,Navalur,Porur,2026-11-25 09:18:29,32.3,702,4,No
+T100878,Perungudi,Navalur,2026-11-25 10:07:06,18.8,313,5,No
+T100617,Perungudi,Perungudi,2026-11-25 10:23:08,3.5,96,4,No
+T100823,Mylapore,Velachery,2026-11-25 12:59:59,11.0,201,5,No
+T100821,Navalur,Mylapore,2026-11-25 13:43:42,31.0,477,5,No
+T100612,Porur,Adyar,2026-11-25 14:36:01,16.4,0,,Yes
+T100732,Navalur,T. Nagar,2026-11-25 15:10:50,28.4,463,4,No
+T100513,Anna Nagar,Anna Nagar,2026-11-25 15:40:13,1.0,58,3,No
+T100434,Anna Nagar,Chennai Central,2026-11-25 15:59:51,8.5,156,3,No
+T100032,Perungudi,Perungudi,2026-11-25 16:09:27,1.4,64,3,No
+T100486,Mylapore,Sholinganallur,2026-11-25 17:22:40,20.6,446,3,No
+T100418,Velachery,Airport,2026-11-25 17:25:37,6.8,0,,Yes
+T100137,Thiruvanmiyur,Anna Nagar,2026-11-25 17:36:28,16.8,373,5,No
+T100955,Adyar,Velachery,2026-11-25 17:41:18,6.3,198,2,No
+T100466,Tambaram,Medavakkam,2026-11-25 17:44:42,13.3,222,5,No
+T100681,Thiruvanmiyur,T. Nagar,2026-11-25 17:53:23,9.6,266,5,No
+T100342,Medavakkam,Besant Nagar,2026-11-25 18:10:58,17.3,406,1,No
+T100836,Guindy,Navalur,2026-11-25 18:25:04,24.4,487,4,No
+T100820,Egmore,Perungudi,2026-11-25 19:51:06,15.1,392,5,No
+T100360,Velachery,Egmore,2026-11-25 19:52:14,15.9,348,5,No
+T100901,Chennai Central,Chromepet,2026-11-25 20:17:58,26.8,411,2,No
+T100882,Airport,Kilpauk,2026-11-25 20:28:40,17.5,0,,Yes
+T100150,Medavakkam,Besant Nagar,2026-11-25 20:33:17,17.0,288,4,No
+T100508,Tambaram,Medavakkam,2026-11-25 21:05:49,13.1,224,5,No
+T100268,Navalur,Navalur,2026-11-25 21:08:24,3.6,95,4,No
+T100674,Siruseri,Siruseri,2026-11-25 23:35:31,2.4,77,5,No
+T100637,Thiruvanmiyur,Porur,2026-11-26 07:22:22,17.0,268,5,No
+T100956,Adyar,Chromepet,2026-11-26 07:50:49,18.0,284,4,No
+T100777,Kilpauk,Kilpauk,2026-11-26 08:06:21,2.7,125,5,No
+T100647,Egmore,Mylapore,2026-11-26 08:09:12,5.2,152,5,No
+T100723,Sholinganallur,Thiruvanmiyur,2026-11-26 08:25:21,13.2,351,3,No
+T100965,Tambaram,Perungudi,2026-11-26 09:29:31,23.4,385,5,No
+T100230,Perungudi,Perungudi,2026-11-26 10:39:24,3.4,91,3,No
+T100655,Thiruvanmiyur,Kilpauk,2026-11-26 10:44:23,16.2,276,5,No
+T100332,Medavakkam,Airport,2026-11-26 11:02:37,11.9,272,4,No
+T100009,Airport,Medavakkam,2026-11-26 11:08:32,11.5,270,5,No
+T100172,Chennai Central,Adyar,2026-11-26 11:21:35,13.2,235,4,No
+T100010,Velachery,Adyar,2026-11-26 11:29:33,6.1,130,4,No
+T100804,Navalur,Egmore,2026-11-26 11:30:28,34.2,527,5,No
+T100538,Guindy,Airport,2026-11-26 11:34:13,7.7,212,5,No
+T100130,Porur,Chromepet,2026-11-26 12:21:43,13.3,237,5,No
+T100306,Thiruvanmiyur,Perungudi,2026-11-26 12:26:10,3.5,94,4,No
+T100904,Thiruvanmiyur,Mylapore,2026-11-26 12:31:34,8.2,159,5,No
+T100224,Anna Nagar,Kilpauk,2026-11-26 12:43:37,4.8,108,3,No
+T100050,Chromepet,Medavakkam,2026-11-26 13:22:19,8.5,169,5,No
+T100069,Chromepet,Siruseri,2026-11-26 13:28:19,23.8,397,4,No
+T100917,Sholinganallur,Porur,2026-11-26 14:20:48,22.7,355,4,No
+T100502,Medavakkam,Guindy,2026-11-26 15:02:49,13.0,222,3,No
+T100913,Guindy,Mylapore,2026-11-26 16:14:25,7.8,157,3,No
+T100190,Besant Nagar,Velachery,2026-11-26 17:11:08,7.6,173,5,No
+T100763,Perungudi,Kilpauk,2026-11-26 17:20:38,17.6,364,4,No
+T100365,Velachery,T. Nagar,2026-11-26 17:38:56,9.1,255,4,No
+T100225,Airport,T. Nagar,2026-11-26 17:40:09,12.1,0,,Yes
+T100811,Sholinganallur,Airport,2026-11-26 17:57:05,16.3,399,5,No
+T100394,Porur,Medavakkam,2026-11-26 18:13:58,17.2,371,5,No
+T100294,Tambaram,Tambaram,2026-11-26 18:22:30,2.6,121,5,No
+T100451,Besant Nagar,Mylapore,2026-11-26 18:28:15,5.7,121,5,No
+T100844,Siruseri,Guindy,2026-11-26 19:01:25,27.8,614,4,No
+T100314,Adyar,Adyar,2026-11-26 19:26:34,3.1,133,5,No
+T100828,Thiruvanmiyur,Porur,2026-11-26 20:47:47,17.8,297,1,No
+T100656,Anna Nagar,Anna Nagar,2026-11-26 21:58:16,1.9,73,5,No
+T100084,Anna Nagar,Airport,2026-11-26 23:50:52,15.1,305,5,No
+T100951,Velachery,Sholinganallur,2026-11-27 06:40:04,11.6,205,4,No
+T100977,Adyar,Siruseri,2026-11-27 07:03:41,26.1,390,3,No
+T100555,Sholinganallur,Sholinganallur,2026-11-27 07:06:43,2.3,76,5,No
+T100072,Porur,Anna Nagar,2026-11-27 07:14:41,10.0,180,5,No
+T100962,Thiruvanmiyur,Tambaram,2026-11-27 07:28:10,25.3,401,5,No
+T100945,Besant Nagar,Medavakkam,2026-11-27 07:40:24,17.4,277,4,No
+T100223,Airport,Adyar,2026-11-27 08:04:21,12.8,411,4,No
+T100198,Siruseri,Siruseri,2026-11-27 08:08:49,2.9,127,5,No
+T100488,Tambaram,Mylapore,2026-11-27 08:09:27,31.8,0,,Yes
+T100410,Siruseri,Kilpauk,2026-11-27 09:00:45,40.6,615,5,No
+T100578,Sholinganallur,Mylapore,2026-11-27 09:39:51,22.4,507,2,No
+T100503,Velachery,Perungudi,2026-11-27 09:46:49,5.1,152,5,No
+T100783,Thiruvanmiyur,Guindy,2026-11-27 09:57:39,6.9,209,3,No
+T100197,Airport,Perungudi,2026-11-27 10:04:34,12.7,0,,Yes
+T100981,Anna Nagar,Navalur,2026-11-27 10:11:16,38.1,552,5,No
+T100646,Chennai Central,Thiruvanmiyur,2026-11-27 10:53:58,14.1,233,3,No
+T100411,Egmore,Porur,2026-11-27 11:09:27,16.5,267,5,No
+T100478,Siruseri,Airport,2026-11-27 11:12:20,26.3,478,5,No
+T100662,T. Nagar,Velachery,2026-11-27 11:25:56,9.2,178,5,No
+T100938,Mylapore,Thiruvanmiyur,2026-11-27 11:53:34,8.1,165,2,No
+T100562,Chennai Central,Navalur,2026-11-27 12:46:49,38.0,544,5,No
+T100753,Perungudi,Chennai Central,2026-11-27 13:39:28,17.1,0,,Yes
+T100019,Perungudi,Thiruvanmiyur,2026-11-27 13:46:03,3.4,95,5,No
+T100541,Anna Nagar,Siruseri,2026-11-27 15:28:24,38.6,560,4,No
+T100200,Sholinganallur,Kilpauk,2026-11-27 15:52:14,26.5,406,2,No
+T100038,Chromepet,Egmore,2026-11-27 16:32:07,24.4,388,4,No
+T100270,Adyar,Thiruvanmiyur,2026-11-27 17:05:40,2.8,99,4,No
+T100284,Guindy,Perungudi,2026-11-27 17:08:15,7.0,192,3,No
+T100839,Thiruvanmiyur,Chennai Central,2026-11-27 17:10:59,14.1,329,5,No
+T100283,Sholinganallur,Siruseri,2026-11-27 17:23:29,12.5,221,4,No
+T100248,Egmore,Navalur,2026-11-27 17:28:31,32.9,520,5,No
+T100193,Anna Nagar,Chennai Central,2026-11-27 17:58:30,9.2,213,4,No
+T100988,Chromepet,Adyar,2026-11-27 18:36:50,18.5,0,,Yes
+T100589,T. Nagar,T. Nagar,2026-11-27 18:44:39,2.6,99,3,No
+T100805,Kilpauk,Chennai Central,2026-11-27 19:48:58,4.5,130,5,No
+T100686,Velachery,Adyar,2026-11-27 20:19:20,6.4,133,4,No
+T100716,Besant Nagar,Perungudi,2026-11-27 20:30:13,6.0,127,4,No
+T100942,T. Nagar,Besant Nagar,2026-11-27 20:41:45,8.2,157,3,No
+T100585,Kilpauk,Sholinganallur,2026-11-27 22:02:30,28.4,440,5,No
+T100339,Porur,Airport,2026-11-27 22:24:00,6.5,192,5,No
+T100840,Medavakkam,Kilpauk,2026-11-27 22:40:46,25.3,375,4,No
+T100872,Adyar,Egmore,2026-11-27 22:47:00,10.7,190,4,No
+T100507,T. Nagar,Adyar,2026-11-27 23:10:43,6.7,140,4,No
+T100785,Airport,Navalur,2026-11-27 23:35:07,25.5,440,4,No
+T100984,Adyar,Chennai Central,2026-11-28 01:22:19,12.8,232,3,No
+T100500,Tambaram,Egmore,2026-11-28 02:29:37,34.3,546,5,No
+T100791,Egmore,Chromepet,2026-11-28 05:00:03,25.8,416,5,No
+T100505,Chromepet,Thiruvanmiyur,2026-11-28 06:38:00,16.6,277,4,No
+T100195,Tambaram,Siruseri,2026-11-28 07:13:45,24.3,365,3,No
+T100088,Sholinganallur,T. Nagar,2026-11-28 08:19:57,19.7,428,5,No
+T100166,Sholinganallur,Navalur,2026-11-28 08:38:09,8.2,211,1,No
+T100090,Perungudi,Chromepet,2026-11-28 09:00:57,15.4,343,5,No
+T100713,Mylapore,Adyar,2026-11-28 09:47:00,5.5,149,4,No
+T100067,Sholinganallur,Navalur,2026-11-28 10:03:16,9.0,170,5,No
+T100739,Chennai Central,Chennai Central,2026-11-28 11:12:28,1.0,59,4,No
+T100264,Tambaram,Guindy,2026-11-28 11:13:40,22.3,372,5,No
+T100751,Navalur,Sholinganallur,2026-11-28 11:50:27,8.9,171,2,No
+T100160,Perungudi,Adyar,2026-11-28 13:33:22,5.3,122,4,No
+T100586,Thiruvanmiyur,Adyar,2026-11-28 14:05:35,2.9,86,5,No
+T100600,T. Nagar,Chennai Central,2026-11-28 15:10:34,7.9,161,4,No
+T100004,Adyar,Adyar,2026-11-28 15:59:24,1.2,61,3,No
+T100436,Navalur,Chromepet,2026-11-28 16:09:55,18.8,317,4,No
+T100242,Guindy,Mylapore,2026-11-28 16:24:00,8.5,159,3,No
+T100027,Airport,Airport,2026-11-28 16:36:06,1.2,121,2,No
+T100136,Anna Nagar,Tambaram,2026-11-28 16:48:47,30.1,449,1,No
+T100695,Navalur,Egmore,2026-11-28 17:01:10,33.5,611,4,No
+T100596,Siruseri,Airport,2026-11-28 18:01:18,25.7,479,2,No
+T100366,Guindy,Porur,2026-11-28 18:08:26,10.7,260,5,No
+T100358,Guindy,Besant Nagar,2026-11-28 18:28:05,7.2,214,3,No
+T100499,Sholinganallur,Guindy,2026-11-28 19:28:05,16.4,264,3,No
+T100292,Velachery,Chromepet,2026-11-28 20:02:39,11.6,241,5,No
+T100016,Airport,Egmore,2026-11-28 20:28:07,17.1,0,,Yes
+T100128,Guindy,Perungudi,2026-11-28 20:36:41,6.9,171,2,No
+T100047,Airport,Kilpauk,2026-11-28 20:47:55,16.9,387,4,No
+T100757,T. Nagar,Adyar,2026-11-28 20:58:02,6.9,175,4,No
+T100481,Chennai Central,Besant Nagar,2026-11-29 02:13:47,12.5,212,5,No
+T100169,Medavakkam,Chromepet,2026-11-29 02:25:32,8.2,155,5,No
+T100422,Anna Nagar,Sholinganallur,2026-11-29 07:04:24,28.3,464,5,No
+T100595,Perungudi,Guindy,2026-11-29 07:13:33,7.7,145,4,No
+T100255,T. Nagar,Airport,2026-11-29 07:40:17,11.9,268,3,No
+T100509,Anna Nagar,Porur,2026-11-29 07:44:55,10.2,187,4,No
+T100964,Sholinganallur,Adyar,2026-11-29 07:51:26,16.1,262,5,No
+T100899,Guindy,Adyar,2026-11-29 08:07:14,5.0,147,5,No
+T100892,Guindy,Velachery,2026-11-29 08:11:52,4.0,121,5,No
+T100051,Airport,Mylapore,2026-11-29 08:27:31,14.4,384,4,No
+T100773,Guindy,Mylapore,2026-11-29 08:37:50,8.3,246,3,No
+T100979,Airport,Tambaram,2026-11-29 08:50:13,14.3,384,5,No
+T100766,Guindy,Navalur,2026-11-29 09:25:40,25.8,390,5,No
+T100551,Perungudi,Airport,2026-11-29 09:47:48,12.6,321,5,No
+T100220,Siruseri,Medavakkam,2026-11-29 09:59:04,15.8,359,5,No
+T100807,Navalur,Egmore,2026-11-29 12:26:25,37.0,551,4,No
+T100430,Kilpauk,Guindy,2026-11-29 12:26:44,12.4,214,5,No
+T100860,Kilpauk,T. Nagar,2026-11-29 14:43:43,6.7,141,4,No
+T100640,Perungudi,Egmore,2026-11-29 14:48:42,16.0,271,5,No
+T100246,Perungudi,Anna Nagar,2026-11-29 16:44:58,19.1,328,4,No
+T100185,Egmore,Navalur,2026-11-29 17:48:18,33.7,0,,Yes
+T100108,Kilpauk,Kilpauk,2026-11-29 19:27:43,1.3,0,,Yes
+T100982,T. Nagar,Sholinganallur,2026-11-29 19:30:07,19.7,321,3,No
+T100219,Porur,Velachery,2026-11-29 19:41:50,12.1,222,5,No
+T100354,Navalur,T. Nagar,2026-11-29 20:07:56,29.2,512,5,No
+T100407,Besant Nagar,Guindy,2026-11-29 20:38:02,7.2,175,5,No
+T100398,Tambaram,Airport,2026-11-29 20:56:02,13.7,347,1,No
+T100214,Siruseri,Perungudi,2026-11-30 04:54:04,23.0,372,5,No
+T100420,Chromepet,Thiruvanmiyur,2026-11-30 07:04:32,16.7,291,2,No
+T100946,Anna Nagar,T. Nagar,2026-11-30 07:36:50,7.3,150,3,No
+T100579,Velachery,Navalur,2026-11-30 07:57:15,21.2,343,5,No
+T100158,Siruseri,Egmore,2026-11-30 08:12:50,35.9,770,5,No
+T100343,Velachery,Velachery,2026-11-30 08:23:45,3.0,86,4,No
+T100958,Besant Nagar,Perungudi,2026-11-30 09:26:18,6.1,167,3,No
+T100140,Siruseri,Chennai Central,2026-11-30 11:24:05,38.8,551,3,No
+T100684,Perungudi,Tambaram,2026-11-30 12:36:03,22.4,373,4,No
+T100400,Tambaram,Mylapore,2026-11-30 12:52:55,29.0,463,5,No
+T100188,Medavakkam,Siruseri,2026-11-30 14:08:54,15.4,253,5,No
+T100030,Velachery,Chromepet,2026-11-30 14:57:58,12.0,203,5,No
+T100879,T. Nagar,Medavakkam,2026-11-30 16:15:41,18.7,308,5,No
+T100346,Perungudi,T. Nagar,2026-11-30 17:07:18,11.0,198,4,No
+T100216,Tambaram,Sholinganallur,2026-11-30 17:34:18,17.7,451,4,No
+T100831,Guindy,T. Nagar,2026-11-30 17:37:14,5.3,119,5,No
+T100417,Velachery,Siruseri,2026-11-30 17:39:10,24.4,0,,Yes
+T100043,Airport,Chromepet,2026-11-30 17:39:21,6.9,232,5,No
+T100075,Sholinganallur,Navalur,2026-11-30 17:58:17,8.0,237,5,No
+T100593,Guindy,Siruseri,2026-11-30 19:30:45,27.7,556,4,No
+T100012,Adyar,Anna Nagar,2026-11-30 20:55:40,13.9,242,5,No
+T100815,Chennai Central,Guindy,2026-11-30 21:28:36,14.2,0,,Yes
+T100995,Perungudi,Egmore,2026-11-30 21:45:22,16.3,269,5,No
+T100989,Siruseri,T. Nagar,2026-11-30 22:39:35,33.7,502,3,No
+T100762,Guindy,Anna Nagar,2026-11-30 22:39:56,11.7,212,3,No
+T100920,Airport,Siruseri,2026-11-30 23:38:41,27.0,493,5,No
+T100359,Guindy,Guindy,2026-12-01 00:05:50,2.8,85,4,No
+T100444,Navalur,Besant Nagar,2026-12-01 00:59:31,25.6,0,,Yes
+T100423,T. Nagar,Siruseri,2026-12-01 01:53:16,31.6,461,3,No
+T100145,Tambaram,Siruseri,2026-12-01 02:55:30,22.3,350,4,No
+T100372,Guindy,Egmore,2026-12-01 05:47:16,11.1,207,5,No
+T100443,Tambaram,Navalur,2026-12-01 08:05:28,21.4,500,5,No
+T100171,Guindy,Medavakkam,2026-12-01 08:35:18,12.8,344,1,No
+T100002,Perungudi,Sholinganallur,2026-12-01 08:41:44,10.1,221,3,No
+T100105,Adyar,Guindy,2026-12-01 09:11:07,5.4,116,3,No
+T100210,Chennai Central,Mylapore,2026-12-01 10:18:24,6.9,143,5,No
+T100281,Sholinganallur,Tambaram,2026-12-01 10:53:44,20.1,0,,Yes
+T100721,Besant Nagar,Adyar,2026-12-01 10:55:02,1.5,66,2,No
+T100465,Tambaram,Mylapore,2026-12-01 11:12:33,30.4,471,4,No
+T100179,Velachery,Egmore,2026-12-01 11:49:55,15.6,266,4,No
+T100476,Sholinganallur,Velachery,2026-12-01 12:05:25,12.2,221,5,No
+T100058,Medavakkam,Egmore,2026-12-01 12:23:04,25.1,387,3,No
+T100653,Guindy,Egmore,2026-12-01 12:43:15,12.4,226,5,No
+T100525,Velachery,Egmore,2026-12-01 13:08:01,15.1,260,5,No
+T100235,Medavakkam,Chennai Central,2026-12-01 14:58:55,27.8,434,5,No
+T100591,Guindy,Velachery,2026-12-01 17:13:08,4.1,123,4,No
+T100724,Chromepet,Porur,2026-12-01 17:41:35,12.3,226,4,No
+T100634,Anna Nagar,Anna Nagar,2026-12-01 17:49:19,3.7,116,4,No
+T100387,Navalur,Sholinganallur,2026-12-01 19:09:07,7.8,231,5,No
+T100487,Navalur,Sholinganallur,2026-12-01 21:14:09,8.2,157,4,No
+T100154,Thiruvanmiyur,Chennai Central,2026-12-02 03:09:43,14.9,249,5,No
+T100782,Chromepet,Besant Nagar,2026-12-02 04:05:18,19.5,331,3,No
+T100768,T. Nagar,Tambaram,2026-12-02 04:32:39,25.7,400,5,No
+T100196,Anna Nagar,Besant Nagar,2026-12-02 05:29:43,15.9,272,3,No
+T100301,Sholinganallur,Airport,2026-12-02 07:19:20,15.4,310,3,No
+T100244,T. Nagar,Airport,2026-12-02 07:22:54,11.6,259,3,No
+T100329,Anna Nagar,Airport,2026-12-02 07:32:42,15.8,334,4,No
+T100163,Perungudi,Medavakkam,2026-12-02 07:42:39,10.8,197,4,No
+T100221,Siruseri,Anna Nagar,2026-12-02 07:52:45,41.3,651,4,No
+T100752,Thiruvanmiyur,Porur,2026-12-02 08:06:00,17.4,290,2,No
+T100566,Sholinganallur,Sholinganallur,2026-12-02 08:24:04,3.4,120,3,No
+T100175,Guindy,Thiruvanmiyur,2026-12-02 09:57:46,7.1,145,4,No
+T100174,Porur,Chromepet,2026-12-02 10:53:32,13.1,232,3,No
+T100923,T. Nagar,T. Nagar,2026-12-02 11:05:04,1.5,67,5,No
+T100849,Kilpauk,Anna Nagar,2026-12-02 11:08:46,4.8,108,5,No
+T100121,Sholinganallur,Egmore,2026-12-02 12:25:45,26.8,407,1,No
+T100717,Tambaram,Chromepet,2026-12-02 14:27:28,8.1,164,5,No
+T100399,Porur,Tambaram,2026-12-02 15:11:24,19.3,309,3,No
+T100563,Chennai Central,Adyar,2026-12-02 15:22:21,12.7,219,2,No
+T100468,Anna Nagar,Tambaram,2026-12-02 15:24:49,29.1,462,5,No
+T100755,Guindy,Guindy,2026-12-02 17:09:03,1.7,68,5,No
+T100462,Perungudi,Velachery,2026-12-02 17:24:42,4.8,140,4,No
+T100818,Airport,Airport,2026-12-02 18:02:06,1.6,127,1,No
+T100545,Sholinganallur,Navalur,2026-12-02 18:26:22,9.0,0,,Yes
+T100249,Velachery,Besant Nagar,2026-12-02 18:49:31,7.7,153,4,No
+T100734,Guindy,Mylapore,2026-12-02 19:18:02,7.8,151,5,No
+T100854,Velachery,Porur,2026-12-02 19:31:06,12.4,284,3,No
+T100961,Porur,Velachery,2026-12-02 20:26:43,12.9,220,5,No
+T100315,Navalur,Navalur,2026-12-02 20:51:36,3.0,87,4,No
+T100280,Airport,Egmore,2026-12-02 22:49:49,16.9,352,5,No
+T100583,Porur,Guindy,2026-12-02 22:54:14,9.9,189,1,No
+T100880,Porur,Perungudi,2026-12-02 22:56:41,17.9,284,5,No
+T100426,Siruseri,Besant Nagar,2026-12-03 00:54:34,29.1,468,5,No
+T100247,Perungudi,Besant Nagar,2026-12-03 05:22:00,6.0,125,4,No
+T100385,Siruseri,Chromepet,2026-12-03 06:48:59,22.4,352,5,No
+T100479,T. Nagar,Besant Nagar,2026-12-03 07:02:59,8.2,155,4,No
+T100055,Kilpauk,Sholinganallur,2026-12-03 07:08:30,28.2,440,4,No
+T100900,Siruseri,Perungudi,2026-12-03 07:27:33,21.0,325,3,No
+T100939,Anna Nagar,Kilpauk,2026-12-03 08:27:24,4.5,163,2,No
+T100299,Mylapore,Tambaram,2026-12-03 08:33:30,27.5,531,5,No
+T100682,Sholinganallur,Chennai Central,2026-12-03 08:40:27,26.3,563,4,No
+T100697,T. Nagar,Anna Nagar,2026-12-03 08:44:47,6.9,204,3,No
+T100874,Thiruvanmiyur,Siruseri,2026-12-03 08:54:37,25.0,456,5,No
+T100074,Sholinganallur,Egmore,2026-12-03 09:05:14,28.1,461,5,No
+T100993,Siruseri,Chromepet,2026-12-03 10:36:27,23.2,360,4,No
+T100726,Chromepet,Kilpauk,2026-12-03 10:37:02,24.2,400,5,No
+T100135,Sholinganallur,Guindy,2026-12-03 11:10:11,16.7,285,5,No
+T100819,Adyar,Egmore,2026-12-03 12:23:43,11.5,215,2,No
+T100862,Kilpauk,Perungudi,2026-12-03 13:10:43,18.9,317,5,No
+T100806,T. Nagar,Kilpauk,2026-12-03 13:21:08,6.6,133,5,No
+T100556,Sholinganallur,Mylapore,2026-12-03 16:45:07,19.9,325,4,No
+T100042,Adyar,Medavakkam,2026-12-03 17:29:28,15.3,310,2,No
+T100391,Velachery,Egmore,2026-12-03 17:44:37,14.3,327,5,No
+T100636,Adyar,Airport,2026-12-03 17:49:18,12.2,277,5,No
+T100201,Airport,Thiruvanmiyur,2026-12-03 18:56:56,12.1,305,5,No
+T100044,Sholinganallur,Navalur,2026-12-03 19:04:29,8.3,196,5,No
+T100801,Siruseri,Mylapore,2026-12-03 19:33:20,31.1,453,2,No
+T100309,Sholinganallur,Anna Nagar,2026-12-03 20:10:03,26.1,394,4,No
+T100553,Siruseri,Airport,2026-12-03 20:54:17,26.3,0,,Yes
+T100575,Chennai Central,Navalur,2026-12-03 21:40:52,37.8,0,,Yes
+T100404,Tambaram,Medavakkam,2026-12-04 02:46:46,13.8,231,5,No
+T100911,Perungudi,Perungudi,2026-12-04 03:48:11,2.5,78,4,No
+T100926,Medavakkam,Medavakkam,2026-12-04 05:50:15,3.1,88,5,No
+T100094,Porur,T. Nagar,2026-12-04 07:40:41,10.6,0,,Yes
+T100349,Airport,Tambaram,2026-12-04 08:18:16,14.6,316,3,No
+T100846,Perungudi,Mylapore,2026-12-04 08:35:16,11.8,200,5,No
+T100070,Porur,Anna Nagar,2026-12-04 08:42:05,10.0,222,5,No
+T100155,Perungudi,Egmore,2026-12-04 09:07:01,16.9,421,5,No
+T100657,Navalur,Thiruvanmiyur,2026-12-04 10:51:49,21.7,358,5,No
+T100078,Velachery,Navalur,2026-12-04 13:03:13,19.8,307,3,No
+T100969,Navalur,Airport,2026-12-04 13:07:33,23.9,441,1,No
+T100688,Guindy,Guindy,2026-12-04 13:44:25,3.6,98,4,No
+T100897,Adyar,Chromepet,2026-12-04 15:01:52,16.6,277,3,No
+T100304,T. Nagar,Tambaram,2026-12-04 15:59:31,24.9,402,1,No
+T100079,Mylapore,Mylapore,2026-12-04 16:15:45,1.5,66,5,No
+T100683,Airport,Siruseri,2026-12-04 17:05:18,26.8,497,5,No
+T100435,Kilpauk,Medavakkam,2026-12-04 17:11:49,24.8,517,4,No
+T100597,Egmore,Porur,2026-12-04 17:20:31,16.4,408,3,No
+T100257,Thiruvanmiyur,Besant Nagar,2026-12-04 17:22:54,2.6,120,5,No
+T100809,Airport,Navalur,2026-12-04 17:44:03,24.3,650,5,No
+T100914,Besant Nagar,Porur,2026-12-04 17:52:24,16.3,359,5,No
+T100307,Perungudi,Medavakkam,2026-12-04 18:14:10,10.4,186,2,No
+T100754,Perungudi,Siruseri,2026-12-04 18:19:37,22.8,417,5,No
+T100544,Navalur,Besant Nagar,2026-12-04 18:42:04,24.7,511,4,No
+T100382,Navalur,Airport,2026-12-04 19:04:47,24.4,442,5,No
+T100363,Airport,Airport,2026-12-04 19:37:07,3.3,196,4,No
+T100526,Anna Nagar,Medavakkam,2026-12-04 19:44:28,25.3,506,4,No
+T100800,Airport,Thiruvanmiyur,2026-12-04 19:48:01,12.5,340,5,No
+T100099,T. Nagar,Velachery,2026-12-04 19:58:44,9.1,0,,Yes
+T100352,Guindy,Thiruvanmiyur,2026-12-04 20:10:07,6.3,135,3,No
+T100733,Sholinganallur,Porur,2026-12-04 22:00:03,24.6,386,3,No
+T100654,Airport,Sholinganallur,2026-12-04 22:38:02,17.1,348,4,No
+T100218,Chennai Central,Velachery,2026-12-04 23:41:48,15.9,263,5,No
+T100631,Airport,Navalur,2026-12-05 03:11:24,24.2,434,4,No
+T100325,Anna Nagar,Adyar,2026-12-05 03:23:31,14.5,238,4,No
+T100750,Porur,Adyar,2026-12-05 05:03:18,16.5,271,5,No
+T100602,T. Nagar,Medavakkam,2026-12-05 07:36:46,20.5,328,4,No
+T100731,Sholinganallur,Medavakkam,2026-12-05 07:48:35,6.1,126,5,No
+T100344,Porur,Perungudi,2026-12-05 07:53:01,15.9,255,5,No
+T100036,Thiruvanmiyur,Sholinganallur,2026-12-05 08:21:17,13.9,305,4,No
+T100737,Sholinganallur,Perungudi,2026-12-05 08:35:57,10.3,290,3,No
+T100429,Anna Nagar,Sholinganallur,2026-12-05 08:37:06,27.0,527,5,No
+T100033,Navalur,Anna Nagar,2026-12-05 09:06:22,37.6,900,2,No
+T100310,Airport,Tambaram,2026-12-05 09:15:06,13.7,400,5,No
+T100941,Porur,Perungudi,2026-12-05 09:26:13,16.4,412,3,No
+T100157,Anna Nagar,Egmore,2026-12-05 10:04:35,7.7,157,4,No
+T100228,Medavakkam,Guindy,2026-12-05 11:08:17,13.3,0,,Yes
+T100832,Kilpauk,Besant Nagar,2026-12-05 13:38:18,12.4,221,4,No
+T100627,Kilpauk,Sholinganallur,2026-12-05 14:06:25,27.2,0,,Yes
+T100856,Mylapore,Sholinganallur,2026-12-05 14:09:42,20.0,319,5,No
+T100790,Velachery,Velachery,2026-12-05 15:28:44,1.1,61,4,No
+T100635,Mylapore,Navalur,2026-12-05 15:34:36,29.3,456,5,No
+T100381,Sholinganallur,Sholinganallur,2026-12-05 16:13:55,3.1,90,3,No
+T100857,Airport,Mylapore,2026-12-05 16:45:29,14.8,324,4,No
+T100667,Anna Nagar,Medavakkam,2026-12-05 17:05:00,24.8,534,5,No
+T100023,Anna Nagar,Kilpauk,2026-12-05 17:09:12,4.5,108,4,No
+T100356,Egmore,Chennai Central,2026-12-05 17:24:09,2.1,72,4,No
+T100851,Egmore,Medavakkam,2026-12-05 17:32:38,23.9,443,5,No
+T100039,Sholinganallur,Kilpauk,2026-12-05 17:47:47,28.2,564,2,No
+T100089,Perungudi,Medavakkam,2026-12-05 18:10:11,9.8,275,2,No
+T100041,Velachery,Airport,2026-12-05 18:11:39,7.2,0,,Yes
+T100845,Egmore,Anna Nagar,2026-12-05 20:11:55,7.7,177,3,No
+T100812,Chennai Central,Kilpauk,2026-12-05 20:37:19,4.3,128,3,No
+T100725,Mylapore,Mylapore,2026-12-05 21:11:01,1.8,83,3,No
+T100460,Porur,Velachery,2026-12-05 22:52:24,11.8,255,5,No
+T100452,Egmore,Airport,2026-12-05 22:59:20,16.8,403,4,No
+T100129,Anna Nagar,Egmore,2026-12-06 06:41:11,7.1,146,4,No
+T100182,Thiruvanmiyur,Chromepet,2026-12-06 06:59:28,17.6,297,3,No
+T100177,Besant Nagar,Medavakkam,2026-12-06 07:01:28,15.8,255,5,No
+T100574,Chromepet,Navalur,2026-12-06 07:09:40,19.1,309,5,No
+T100059,Perungudi,Besant Nagar,2026-12-06 07:11:46,6.1,131,2,No
+T100178,Thiruvanmiyur,Perungudi,2026-12-06 07:13:35,3.2,90,5,No
+T100368,Mylapore,Egmore,2026-12-06 07:22:35,5.5,122,5,No
+T100192,Velachery,Porur,2026-12-06 07:58:18,12.1,207,5,No
+T100999,Chromepet,Perungudi,2026-12-06 08:09:35,15.3,371,3,No
+T100049,Perungudi,Guindy,2026-12-06 08:26:26,7.1,214,5,No
+T100120,Anna Nagar,Kilpauk,2026-12-06 08:35:53,4.8,140,5,No
+T100532,Anna Nagar,Kilpauk,2026-12-06 08:42:42,4.4,155,4,No
+T100092,Guindy,Porur,2026-12-06 09:53:42,10.3,189,4,No
+T100091,T. Nagar,Thiruvanmiyur,2026-12-06 09:54:19,9.1,0,,Yes
+T100457,Navalur,Sholinganallur,2026-12-06 11:46:08,8.1,151,4,No
+T100194,Thiruvanmiyur,Siruseri,2026-12-06 11:58:36,23.1,380,5,No
+T100347,Besant Nagar,Egmore,2026-12-06 12:10:02,11.1,207,4,No
+T100709,Adyar,Guindy,2026-12-06 12:41:13,5.6,124,5,No
+T100639,Mylapore,Sholinganallur,2026-12-06 13:01:20,20.8,330,3,No
+T100147,Egmore,Besant Nagar,2026-12-06 13:11:51,10.4,194,5,No
+T100184,Adyar,Egmore,2026-12-06 13:43:49,10.2,195,5,No
+T100718,Velachery,Navalur,2026-12-06 13:45:32,21.6,330,5,No
+T100644,Velachery,Velachery,2026-12-06 14:11:36,2.5,80,2,No
+T100238,Anna Nagar,Medavakkam,2026-12-06 14:22:01,24.8,381,5,No
+T100537,Siruseri,Sholinganallur,2026-12-06 15:22:07,12.3,224,4,No
+T100861,Siruseri,Airport,2026-12-06 15:22:15,28.9,515,1,No
+T100569,Siruseri,Mylapore,2026-12-06 17:00:11,33.3,0,,Yes
+T100345,Adyar,Mylapore,2026-12-06 17:00:19,5.5,123,4,No
+T100482,Mylapore,T. Nagar,2026-12-06 17:01:24,5.0,0,,Yes
+T100743,Navalur,Navalur,2026-12-06 17:39:16,3.0,126,4,No
+T100689,Porur,Chennai Central,2026-12-06 17:44:43,17.7,361,5,No
+T100501,T. Nagar,Anna Nagar,2026-12-06 18:05:07,7.6,188,4,No
+T100929,T. Nagar,Mylapore,2026-12-06 18:07:17,4.9,140,5,No
+T100704,Mylapore,Chennai Central,2026-12-06 18:23:40,7.1,176,3,No
+T100933,Kilpauk,Siruseri,2026-12-06 18:44:27,38.3,899,2,No
+T100057,Kilpauk,Medavakkam,2026-12-06 19:15:06,26.4,557,5,No
+T100156,Chennai Central,Chromepet,2026-12-06 20:31:12,25.3,495,3,No
+T100788,Sholinganallur,Tambaram,2026-12-06 21:08:30,20.0,402,5,No
+T100256,Thiruvanmiyur,Tambaram,2026-12-06 21:23:29,26.6,0,,Yes
+T100910,Velachery,Siruseri,2026-12-06 21:30:26,24.6,461,5,No
+T100908,Chennai Central,Sholinganallur,2026-12-06 22:23:03,28.8,0,,Yes
+T100328,Thiruvanmiyur,Chromepet,2026-12-06 22:41:17,17.0,333,5,No
+T100302,Kilpauk,Guindy,2026-12-06 22:44:56,12.7,274,4,No
+T100830,Navalur,Medavakkam,2026-12-07 00:03:37,12.4,225,5,No
+T100202,Chennai Central,Mylapore,2026-12-07 05:28:14,6.9,144,5,No
+T100176,Medavakkam,Mylapore,2026-12-07 05:30:10,20.8,342,5,No
+T100679,Egmore,Perungudi,2026-12-07 06:38:24,15.4,252,4,No
+T100402,Egmore,Porur,2026-12-07 07:43:30,16.1,271,5,No
+T100350,T. Nagar,Thiruvanmiyur,2026-12-07 07:54:48,10.1,176,4,No
+T100413,T. Nagar,Airport,2026-12-07 07:55:42,11.0,253,2,No
+T100793,Thiruvanmiyur,Guindy,2026-12-07 08:26:32,6.3,170,4,No
+T100980,Velachery,Navalur,2026-12-07 09:58:44,19.7,423,5,No
+T100496,Thiruvanmiyur,Chennai Central,2026-12-07 10:39:47,15.2,257,4,No
+T100659,T. Nagar,Kilpauk,2026-12-07 10:44:01,6.6,138,5,No
+T100789,Perungudi,Kilpauk,2026-12-07 11:04:42,18.5,308,5,No
+T100835,Navalur,Besant Nagar,2026-12-07 12:52:42,25.5,0,,Yes
+T100233,Velachery,Sholinganallur,2026-12-07 13:45:13,12.1,209,3,No
+T100881,Kilpauk,Chromepet,2026-12-07 13:48:12,24.4,369,5,No
+T100191,Adyar,Medavakkam,2026-12-07 15:16:41,15.1,248,5,No
+T100116,Porur,Porur,2026-12-07 15:24:26,2.4,77,5,No
+T100355,Chennai Central,Medavakkam,2026-12-07 15:42:55,26.4,413,5,No
+T100550,Thiruvanmiyur,Besant Nagar,2026-12-07 16:13:36,2.9,85,4,No
+T100438,Navalur,Egmore,2026-12-07 16:28:26,32.9,523,5,No
+T100693,Anna Nagar,Navalur,2026-12-07 16:46:35,38.8,552,4,No
+T100261,Velachery,Porur,2026-12-07 17:14:27,12.7,210,5,No
+T100666,Navalur,Chromepet,2026-12-07 17:26:11,19.5,359,5,No
+T100213,Chennai Central,Navalur,2026-12-07 17:31:29,34.5,655,4,No
+T100554,Egmore,Mylapore,2026-12-07 17:49:12,5.6,0,,Yes
+T100948,Medavakkam,Sholinganallur,2026-12-07 18:29:40,6.1,164,5,No
+T100112,Besant Nagar,Adyar,2026-12-07 18:51:08,1.5,86,3,No
+T100758,Anna Nagar,Navalur,2026-12-07 18:52:21,37.7,824,1,No
+T100326,T. Nagar,Chromepet,2026-12-07 19:05:18,17.4,276,1,No
+T100618,T. Nagar,Sholinganallur,2026-12-07 19:14:08,22.3,435,5,No
+T100884,Tambaram,Anna Nagar,2026-12-07 19:31:43,29.1,432,5,No
+T100334,T. Nagar,Chromepet,2026-12-07 19:48:58,17.8,387,5,No
+T100607,Velachery,Thiruvanmiyur,2026-12-07 20:08:53,6.1,125,5,No
+T100040,Porur,Adyar,2026-12-07 20:32:19,16.0,262,4,No
+T100018,Egmore,T. Nagar,2026-12-07 21:36:36,6.1,133,5,No
+T100936,Chromepet,Chromepet,2026-12-07 22:26:44,2.6,80,5,No
+T100514,T. Nagar,Egmore,2026-12-08 00:43:21,6.0,131,5,No
+T100633,Thiruvanmiyur,Sholinganallur,2026-12-08 03:27:56,14.0,237,5,No
+T100983,Tambaram,T. Nagar,2026-12-08 07:19:51,27.2,421,1,No
+T100722,Thiruvanmiyur,T. Nagar,2026-12-08 07:40:29,9.9,186,4,No
+T100265,Velachery,Guindy,2026-12-08 07:46:24,3.7,96,5,No
+T100614,Sholinganallur,Anna Nagar,2026-12-08 07:48:10,27.9,452,4,No
+T100573,Sholinganallur,Airport,2026-12-08 07:56:31,15.3,304,4,No
+T100331,Egmore,Siruseri,2026-12-08 08:03:51,39.9,917,4,No
+T100710,T. Nagar,Airport,2026-12-08 08:19:05,10.9,313,3,No
+T100286,T. Nagar,Chennai Central,2026-12-08 08:19:29,7.9,149,5,No
+T100412,Guindy,Airport,2026-12-08 08:35:50,7.6,239,5,No
+T100949,Velachery,Airport,2026-12-08 09:03:17,6.7,228,4,No
+T100625,Anna Nagar,Navalur,2026-12-08 11:18:35,37.3,535,5,No
+T100045,Perungudi,T. Nagar,2026-12-08 12:11:51,12.4,0,,Yes
+T100077,Sholinganallur,T. Nagar,2026-12-08 12:32:52,22.7,367,5,No
+T100630,Medavakkam,T. Nagar,2026-12-08 13:07:16,19.3,304,5,No
+T100632,Airport,Siruseri,2026-12-08 14:29:12,26.1,468,4,No
+T100125,Kilpauk,Thiruvanmiyur,2026-12-08 15:37:28,15.7,274,1,No
+T100011,Perungudi,Chromepet,2026-12-08 16:07:18,14.6,247,3,No
+T100475,Chennai Central,Besant Nagar,2026-12-08 16:32:05,11.9,206,5,No
+T100373,Velachery,Chennai Central,2026-12-08 16:47:38,16.3,278,5,No
+T100902,Thiruvanmiyur,T. Nagar,2026-12-08 17:20:09,9.4,271,5,No
+T100250,Medavakkam,Perungudi,2026-12-08 17:34:13,11.2,205,5,No
+T100905,Chromepet,Medavakkam,2026-12-08 17:47:14,8.5,193,3,No
+T100841,Chennai Central,Airport,2026-12-08 17:50:42,20.2,569,5,No
+T100592,Airport,Anna Nagar,2026-12-08 18:14:20,14.5,381,5,No
+T100622,T. Nagar,Siruseri,2026-12-08 18:15:32,33.2,526,4,No
+T100837,Tambaram,Egmore,2026-12-08 18:55:51,30.3,603,5,No
+T100997,Siruseri,Perungudi,2026-12-08 19:08:25,22.1,547,4,No
+T100056,Thiruvanmiyur,Adyar,2026-12-08 19:19:06,2.8,110,5,No
+T100279,Guindy,Porur,2026-12-08 19:20:05,10.6,190,3,No
+T100416,Porur,Perungudi,2026-12-08 19:40:31,16.9,349,4,No
+T100470,Velachery,Sholinganallur,2026-12-08 19:44:52,11.8,240,5,No
+T100211,Navalur,Besant Nagar,2026-12-08 19:58:13,23.6,531,3,No
+T100274,Airport,Adyar,2026-12-08 20:21:51,12.4,278,1,No
+T100266,Egmore,Chromepet,2026-12-08 21:01:54,26.1,425,4,No
+T100972,Chromepet,Egmore,2026-12-08 21:45:29,25.4,414,5,No
+T100445,Anna Nagar,Tambaram,2026-12-09 00:23:12,28.6,446,5,No
+T100063,Mylapore,Besant Nagar,2026-12-09 02:18:14,5.4,118,5,No
+T100883,Anna Nagar,Siruseri,2026-12-09 02:38:17,40.5,0,,Yes
+T100229,Anna Nagar,Navalur,2026-12-09 06:16:15,37.3,563,5,No
+T100456,T. Nagar,Kilpauk,2026-12-09 07:31:14,6.2,132,5,No
+T100316,Velachery,Mylapore,2026-12-09 08:02:27,10.3,274,5,No
+T100323,Navalur,Siruseri,2026-12-09 08:19:45,3.3,111,4,No
+T100232,Airport,Medavakkam,2026-12-09 09:24:17,12.1,375,5,No
+T100319,Siruseri,Adyar,2026-12-09 09:34:56,26.5,603,4,No
+T100643,Sholinganallur,Siruseri,2026-12-09 09:42:34,11.4,302,5,No
+T100096,Adyar,Navalur,2026-12-09 09:55:21,24.9,618,1,No
+T100318,Thiruvanmiyur,Siruseri,2026-12-09 12:26:09,23.2,371,2,No
+T100206,Adyar,Guindy,2026-12-09 13:03:35,5.2,116,5,No
+T100706,Perungudi,Perungudi,2026-12-09 14:04:05,2.0,72,5,No
+T101000,Porur,Sholinganallur,2026-12-09 14:44:12,21.8,328,5,No
+T100205,Sholinganallur,Airport,2026-12-09 14:44:26,16.1,323,4,No
+T100353,Perungudi,Navalur,2026-12-09 15:28:11,18.6,313,3,No
+T100414,Perungudi,Egmore,2026-12-09 15:44:43,16.8,268,5,No
+T100747,Anna Nagar,Anna Nagar,2026-12-09 16:21:53,1.8,69,5,No
+T100765,Velachery,Navalur,2026-12-09 17:04:10,20.6,431,5,No
+T100740,Chennai Central,Chromepet,2026-12-09 17:14:31,28.7,433,4,No
+T100035,Airport,Guindy,2026-12-09 17:24:55,7.0,268,5,No
+T100409,Tambaram,Navalur,2026-12-09 18:22:37,23.0,362,4,No
+T100386,Tambaram,Airport,2026-12-09 18:34:18,15.7,369,1,No
+T100940,Siruseri,Velachery,2026-12-09 19:05:41,22.1,505,4,No
+T100991,Adyar,Porur,2026-12-09 19:42:49,15.8,271,4,No
+T100267,Velachery,Perungudi,2026-12-09 20:15:31,4.7,108,5,No
+T100277,Siruseri,Kilpauk,2026-12-09 20:47:41,38.7,571,4,No
+T100661,Besant Nagar,Airport,2026-12-09 21:28:30,14.8,301,4,No
+T100408,Egmore,Kilpauk,2026-12-10 00:49:43,3.2,90,5,No
+T100889,T. Nagar,T. Nagar,2026-12-10 01:22:14,3.2,88,5,No
+T100324,Velachery,Mylapore,2026-12-10 05:02:29,10.3,186,5,No
+T100341,Mylapore,Velachery,2026-12-10 05:18:29,11.4,205,3,No
+T100431,Chromepet,Mylapore,2026-12-10 07:17:51,21.0,334,5,No
+T100813,Perungudi,Chennai Central,2026-12-10 07:47:13,19.1,307,1,No
+T100685,Anna Nagar,Medavakkam,2026-12-10 09:16:37,23.4,354,5,No
+T100795,Anna Nagar,Anna Nagar,2026-12-10 09:39:23,1.1,72,4,No
+T100677,Guindy,Adyar,2026-12-10 10:01:05,5.3,121,4,No
+T100957,Anna Nagar,Chromepet,2026-12-10 10:06:38,21.7,335,3,No
+T100893,Adyar,Anna Nagar,2026-12-10 12:38:12,13.4,221,2,No
+T100098,Airport,Chennai Central,2026-12-10 16:23:06,20.3,386,2,No
+T100464,Anna Nagar,Perungudi,2026-12-10 16:33:02,19.4,326,5,No
+T100772,Thiruvanmiyur,Chennai Central,2026-12-10 16:41:00,15.0,254,5,No
+T100530,Chromepet,Airport,2026-12-10 17:06:20,7.4,212,5,No
+T100122,Velachery,Besant Nagar,2026-12-10 17:23:05,7.6,147,4,No
+T100761,Besant Nagar,Sholinganallur,2026-12-10 17:24:41,16.6,271,5,No
+T100305,Velachery,Adyar,2026-12-10 17:40:46,6.7,198,4,No
+T100289,Thiruvanmiyur,Perungudi,2026-12-10 18:14:08,3.1,131,4,No
+T100944,Sholinganallur,Siruseri,2026-12-10 18:20:21,11.1,291,5,No
+T100570,Porur,Velachery,2026-12-10 19:07:31,12.6,252,5,No
+T100287,Chennai Central,Anna Nagar,2026-12-10 19:09:05,9.1,0,,Yes
+T100641,Mylapore,Velachery,2026-12-10 19:13:18,10.6,262,5,No
+T100738,Sholinganallur,Sholinganallur,2026-12-10 19:28:43,1.4,98,5,No
+T100729,Anna Nagar,Airport,2026-12-10 20:03:12,14.2,305,4,No
+T100093,Sholinganallur,Navalur,2026-12-10 20:18:49,8.8,169,4,No
+T100472,Velachery,Medavakkam,2026-12-10 20:38:41,9.7,184,5,No
+T100497,Sholinganallur,Besant Nagar,2026-12-10 20:56:15,16.0,264,4,No
+T100690,Besant Nagar,Anna Nagar,2026-12-11 03:30:41,14.4,238,3,No
+T100162,T. Nagar,Porur,2026-12-11 06:12:40,12.1,208,4,No
+T100208,Guindy,Perungudi,2026-12-11 06:51:48,7.3,149,5,No
+T100489,Egmore,Anna Nagar,2026-12-11 07:44:45,8.1,164,2,No
+T100371,Anna Nagar,Kilpauk,2026-12-11 08:41:35,4.6,0,,Yes
+T100083,Airport,Porur,2026-12-11 08:44:15,7.0,236,5,No
+T100886,Chennai Central,Chromepet,2026-12-11 08:45:17,27.0,488,5,No
+T100427,Siruseri,Medavakkam,2026-12-11 09:11:48,16.3,349,5,No
+T100425,Mylapore,Tambaram,2026-12-11 09:14:12,31.2,0,,Yes
+T100638,T. Nagar,Velachery,2026-12-11 09:21:10,8.7,206,5,No
+T100138,Velachery,Guindy,2026-12-11 09:41:30,4.0,102,5,No
+T100227,T. Nagar,Egmore,2026-12-11 11:18:26,6.0,124,2,No
+T100102,Guindy,Tambaram,2026-12-11 11:43:23,21.6,364,5,No
+T100825,T. Nagar,Kilpauk,2026-12-11 13:57:28,6.8,139,5,No
+T100824,Guindy,T. Nagar,2026-12-11 14:36:50,5.9,127,3,No
+T100606,Adyar,Besant Nagar,2026-12-11 15:13:46,1.6,68,5,No
+T100087,Kilpauk,Besant Nagar,2026-12-11 15:39:04,12.5,223,5,No
+T100973,Siruseri,Thiruvanmiyur,2026-12-11 16:12:49,24.1,361,4,No
+T100925,Chennai Central,Siruseri,2026-12-11 16:20:23,37.1,555,3,No
+T100714,Navalur,Kilpauk,2026-12-11 16:22:19,34.7,545,4,No
+T100797,Porur,Egmore,2026-12-11 17:04:21,15.0,375,5,No
+T100149,Velachery,Perungudi,2026-12-11 17:17:07,5.0,177,3,No
+T100336,Anna Nagar,Adyar,2026-12-11 17:33:19,14.1,278,5,No
+T100252,Thiruvanmiyur,Egmore,2026-12-11 17:40:27,12.9,277,3,No
+T100110,Mylapore,Adyar,2026-12-11 17:56:49,5.6,147,5,No
+T100853,Siruseri,T. Nagar,2026-12-11 18:17:00,30.9,561,2,No
+T100518,Chromepet,Adyar,2026-12-11 18:19:45,18.7,297,3,No
+T100097,Navalur,Chennai Central,2026-12-11 18:23:05,37.8,554,5,No
+T100389,Chennai Central,Perungudi,2026-12-11 18:35:29,18.4,0,,Yes
+T100085,Kilpauk,Adyar,2026-12-11 19:06:33,13.3,235,4,No
+T100393,Velachery,Chromepet,2026-12-11 19:57:34,10.9,201,3,No
+T100528,Anna Nagar,T. Nagar,2026-12-11 20:16:58,7.2,141,5,No
+T100484,Navalur,Navalur,2026-12-11 20:24:14,3.9,99,2,No
+T100152,T. Nagar,T. Nagar,2026-12-11 20:39:27,1.8,72,5,No
+T100168,Guindy,Tambaram,2026-12-11 20:52:20,22.9,372,5,No
+T100671,T. Nagar,Navalur,2026-12-11 22:17:47,29.0,444,5,No
+T100522,Chromepet,Besant Nagar,2026-12-12 05:33:49,19.5,309,5,No
+T100022,Mylapore,Airport,2026-12-12 06:24:00,16.6,329,5,No
+T100557,Egmore,Guindy,2026-12-12 07:11:16,11.2,204,5,No
+T100565,Guindy,Airport,2026-12-12 07:44:22,7.5,214,5,No
+T100960,T. Nagar,Egmore,2026-12-12 08:04:24,5.9,153,5,No
+T100621,Perungudi,Medavakkam,2026-12-12 08:42:22,9.7,223,2,No
+T100263,Thiruvanmiyur,Egmore,2026-12-12 09:24:49,14.2,295,5,No
+T100767,Adyar,Thiruvanmiyur,2026-12-12 11:10:59,2.9,84,4,No
+T100101,Anna Nagar,T. Nagar,2026-12-12 12:06:53,7.4,147,5,No
+T100034,Adyar,Anna Nagar,2026-12-12 12:11:47,15.2,264,4,No
+T100735,Perungudi,Chromepet,2026-12-12 12:39:32,15.8,259,5,No
+T100705,Perungudi,Thiruvanmiyur,2026-12-12 13:54:33,3.4,0,,Yes
+T100139,Sholinganallur,Besant Nagar,2026-12-12 14:53:27,15.0,265,3,No
+T100014,T. Nagar,T. Nagar,2026-12-12 15:05:05,3.2,91,4,No
+T100534,Sholinganallur,Guindy,2026-12-12 16:48:40,16.6,283,5,No
+T100008,Sholinganallur,Medavakkam,2026-12-12 17:13:41,6.0,187,4,No
+T100380,Anna Nagar,Anna Nagar,2026-12-12 17:20:32,1.2,61,4,No
+T100866,T. Nagar,T. Nagar,2026-12-12 17:25:22,1.0,0,,Yes
+T100388,Siruseri,Airport,2026-12-12 17:32:09,25.6,547,5,No
+T100708,Tambaram,Airport,2026-12-12 17:35:55,14.3,0,,Yes
+T100827,Velachery,Navalur,2026-12-12 17:42:08,21.8,498,3,No
+T100623,Airport,Guindy,2026-12-12 18:00:46,7.1,239,5,No
+T100351,T. Nagar,Chromepet,2026-12-12 18:23:52,18.2,295,5,No
+T100395,Thiruvanmiyur,Mylapore,2026-12-12 18:46:54,7.9,0,,Yes
+T100295,Sholinganallur,Perungudi,2026-12-12 19:17:03,10.5,287,1,No
+T100784,Chennai Central,Chennai Central,2026-12-12 19:17:56,2.9,0,,Yes
+T100473,Sholinganallur,Chennai Central,2026-12-12 19:26:59,29.5,562,2,No
+T100816,Velachery,Chromepet,2026-12-12 19:28:40,12.1,221,5,No
+T100369,Airport,Chromepet,2026-12-12 19:51:00,7.4,0,,Yes
+T100013,Airport,Siruseri,2026-12-13 00:20:31,25.0,472,3,No
+T100561,Mylapore,Sholinganallur,2026-12-13 04:24:17,20.1,318,5,No
+T100254,Chennai Central,Thiruvanmiyur,2026-12-13 06:17:55,15.4,265,5,No
+T100663,Sholinganallur,Tambaram,2026-12-13 06:29:12,18.4,0,,Yes
+T100490,Thiruvanmiyur,Medavakkam,2026-12-13 07:04:35,13.7,241,3,No
+T100511,T. Nagar,Chennai Central,2026-12-13 07:36:31,8.2,161,5,No
+T100887,Egmore,Tambaram,2026-12-13 07:55:50,30.2,491,5,No
+T100906,Guindy,T. Nagar,2026-12-13 07:58:22,5.5,125,5,No
+T100808,Chromepet,Perungudi,2026-12-13 07:59:36,14.0,246,4,No
+T100559,Velachery,Velachery,2026-12-13 08:25:11,2.9,83,5,No
+T100073,Thiruvanmiyur,Medavakkam,2026-12-13 09:07:29,14.0,376,3,No
+T100115,Sholinganallur,Porur,2026-12-13 10:00:11,24.4,387,5,No
+T100670,Velachery,Navalur,2026-12-13 10:29:08,19.3,321,5,No
+T100467,T. Nagar,Besant Nagar,2026-12-13 11:20:35,8.4,159,4,No
+T100702,Perungudi,Mylapore,2026-12-13 11:46:18,11.5,210,3,No
+T100745,Airport,Airport,2026-12-13 12:28:20,1.0,118,4,No
+T100364,Sholinganallur,Kilpauk,2026-12-13 12:37:30,29.2,466,4,No
+T100207,Adyar,Velachery,2026-12-13 13:23:05,6.4,0,,Yes
+T100865,Egmore,Perungudi,2026-12-13 13:39:54,16.3,267,5,No
+T100867,Mylapore,Adyar,2026-12-13 14:09:49,5.7,121,5,No
+T100912,Navalur,Tambaram,2026-12-13 15:19:45,21.1,355,5,No
+T100645,Adyar,Thiruvanmiyur,2026-12-13 15:40:03,2.8,83,5,No
+T100291,Sholinganallur,Anna Nagar,2026-12-13 15:52:46,27.3,401,5,No
+T100548,Sholinganallur,Anna Nagar,2026-12-13 16:09:42,27.5,442,4,No
+T100419,Sholinganallur,Kilpauk,2026-12-13 16:22:52,26.6,420,2,No
+T100707,Guindy,Guindy,2026-12-13 16:57:36,1.2,62,4,No
+T100590,Airport,Airport,2026-12-13 17:56:03,1.3,0,,Yes
+T100029,Sholinganallur,Porur,2026-12-13 17:56:08,22.3,365,5,No
+T100515,Velachery,Egmore,2026-12-13 17:58:30,15.8,317,3,No
+T100527,Thiruvanmiyur,Thiruvanmiyur,2026-12-13 18:29:36,1.4,95,4,No
+T100516,Tambaram,Thiruvanmiyur,2026-12-13 18:53:33,24.2,0,,Yes
+T100187,Besant Nagar,Guindy,2026-12-13 18:55:59,6.6,131,5,No
+T100024,Sholinganallur,Siruseri,2026-12-13 19:10:03,12.5,0,,Yes
+T100658,Thiruvanmiyur,Airport,2026-12-13 19:45:27,13.8,305,4,No
+T100161,Thiruvanmiyur,Siruseri,2026-12-13 19:53:07,24.6,484,4,No
+T100463,Sholinganallur,Navalur,2026-12-13 20:05:29,8.8,192,2,No
+T100907,Anna Nagar,Kilpauk,2026-12-13 20:15:13,4.9,131,1,No
+T100186,Chromepet,Perungudi,2026-12-13 20:26:56,15.5,0,,Yes
+T100333,Velachery,Navalur,2026-12-13 21:22:32,19.9,372,4,No
+T100719,Airport,Egmore,2026-12-13 21:38:54,17.5,392,5,No
+T100928,Anna Nagar,Adyar,2026-12-13 22:25:49,14.2,0,,Yes
+T100608,Navalur,Velachery,2026-12-13 22:48:24,19.3,372,5,No
